@@ -1,5 +1,8 @@
 <img width="922" height="572" alt="winpos" src="https://github.com/user-attachments/assets/4396f0d7-2434-4ebd-bb80-1aba78496e24" />
 
+- ⬇ ダウンロード  
+https://github.com/sshstg103-sudo/winposfixer/releases/latest
+
 # WinPosFixer
 
 ## 概要
